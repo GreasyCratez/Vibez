@@ -1,0 +1,29 @@
+{
+  "name": "Vibez",
+  "manufacturer": "GreasyCratez",
+  "version": "0.1.0",
+  "sdk-version": "1.2",
+  "format": "vst2",
+  "kind": "effect",
+  "uid": "Vibz",
+  "numInputs": 2,
+  "numOutputs": 2,
+  "category": "Effect",
+  "shortName": "VIBEZ",
+  "knobs": [
+    { "parameter": 1, "label": "Speed" },
+    { "parameter": 4, "label": "Intens" },
+    { "parameter": 3, "label": "Mode" }
+  ],
+  "shiftKnobs": [
+    { "parameter": 7, "label": "Throb" },
+    { "parameter": 8, "label": "Drive" },
+    { "parameter": 9, "label": "Stereo" }
+  ],
+  "file32": "VST/vibez-arm32.so",
+  "file64": "VST/vibez-arm64.so",
+  "description": "A lamp-and-photocell swirl: four staggered all-pass stages around one bulb, chorus or vibrato, with the bulb's own slow throb.",
+  "author": "GreasyCratez",
+  "url": "",
+  "license": "MIT"
+}
